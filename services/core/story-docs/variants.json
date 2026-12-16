@@ -18,6 +18,14 @@
           "const Compare = () => <StoryPage page=\"compare\" />;"
         ]
       },
+      "variants--cashmere": {
+        "id": "variants--cashmere",
+        "name": "Кашемир",
+        "snippet": "const Cashmere = () => <StoryPage page=\"cashmere\" />;",
+        "template": [
+          "const Cashmere = () => <StoryPage page=\"cashmere\" />;"
+        ]
+      },
       "variants--palettes": {
         "id": "variants--palettes",
         "name": "Палитры",
