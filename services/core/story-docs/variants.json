@@ -1,0 +1,39 @@
+{
+  "components": {
+    "variants": {
+      "id": "variants",
+      "name": "Вариантывитрины",
+      "path": "./src/Variants.stories.tsx",
+      "import": "import { StoryPage } from './story.tsx';",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "variants": {
+      "variants--compare": {
+        "id": "variants--compare",
+        "name": "Сравнение",
+        "snippet": "const Compare = () => <StoryPage page=\"compare\" />;",
+        "template": [
+          "const Compare = () => <StoryPage page=\"compare\" />;"
+        ]
+      },
+      "variants--palettes": {
+        "id": "variants--palettes",
+        "name": "Палитры",
+        "snippet": "const Palettes = () => <StoryPage page=\"palettes\" />;",
+        "template": [
+          "const Palettes = () => <StoryPage page=\"palettes\" />;"
+        ]
+      },
+      "variants--compositions": {
+        "id": "variants--compositions",
+        "name": "Композиции",
+        "snippet": "const Compositions = () => <StoryPage page=\"compositions\" />;",
+        "template": [
+          "const Compositions = () => <StoryPage page=\"compositions\" />;"
+        ]
+      }
+    }
+  }
+}

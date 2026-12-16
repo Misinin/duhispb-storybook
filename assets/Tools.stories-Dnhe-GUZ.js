@@ -1,1 +1,0 @@
-import{j as t,S as s}from"./story-m7JQnnYl.js";import"./iframe-BZOoxj__.js";import"./preload-helper-PPVm8Dsz.js";const n={tags:["!manifest"],title:"Инструменты",id:"tools"},a={name:"Контраст",render:()=>t.jsx(s,{page:"contrast"})},m={name:"Токены",render:()=>t.jsx(s,{page:"tokens"})},i=["Contrast","Tokens"];export{a as Contrast,m as Tokens,i as __namedExportsOrder,n as default};
