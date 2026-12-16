@@ -1,0 +1,63 @@
+{
+  "components": {
+    "foundations": {
+      "id": "foundations",
+      "name": "Основы",
+      "path": "./src/Foundations.stories.tsx",
+      "import": "import { StoryPage } from './story.tsx';",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "foundations": {
+      "foundations--overview": {
+        "id": "foundations--overview",
+        "name": "Обзор",
+        "snippet": "const Overview = () => <StoryPage page=\"overview\" />;",
+        "template": [
+          "const Overview = () => <StoryPage page=\"overview\" />;"
+        ]
+      },
+      "foundations--colors": {
+        "id": "foundations--colors",
+        "name": "Цвета",
+        "snippet": "const Colors = () => <StoryPage page=\"colors\" />;",
+        "template": [
+          "const Colors = () => <StoryPage page=\"colors\" />;"
+        ]
+      },
+      "foundations--typography": {
+        "id": "foundations--typography",
+        "name": "Типографика",
+        "snippet": "const Typography = () => <StoryPage page=\"typography\" />;",
+        "template": [
+          "const Typography = () => <StoryPage page=\"typography\" />;"
+        ]
+      },
+      "foundations--layout": {
+        "id": "foundations--layout",
+        "name": "Сетка и отступы",
+        "snippet": "const Layout = () => <StoryPage page=\"layout\" />;",
+        "template": [
+          "const Layout = () => <StoryPage page=\"layout\" />;"
+        ]
+      },
+      "foundations--surfaces": {
+        "id": "foundations--surfaces",
+        "name": "Форма и тени",
+        "snippet": "const Surfaces = () => <StoryPage page=\"surfaces\" />;",
+        "template": [
+          "const Surfaces = () => <StoryPage page=\"surfaces\" />;"
+        ]
+      },
+      "foundations--icons": {
+        "id": "foundations--icons",
+        "name": "Иконки",
+        "snippet": "const Icons = () => <StoryPage page=\"icons\" />;",
+        "template": [
+          "const Icons = () => <StoryPage page=\"icons\" />;"
+        ]
+      }
+    }
+  }
+}

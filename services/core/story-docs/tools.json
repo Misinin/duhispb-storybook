@@ -1,0 +1,31 @@
+{
+  "components": {
+    "tools": {
+      "id": "tools",
+      "name": "Инструменты",
+      "path": "./src/Tools.stories.tsx",
+      "import": "import { StoryPage } from './story.tsx';",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "tools": {
+      "tools--contrast": {
+        "id": "tools--contrast",
+        "name": "Контраст",
+        "snippet": "const Contrast = () => <StoryPage page=\"contrast\" />;",
+        "template": [
+          "const Contrast = () => <StoryPage page=\"contrast\" />;"
+        ]
+      },
+      "tools--tokens": {
+        "id": "tools--tokens",
+        "name": "Токены",
+        "snippet": "const Tokens = () => <StoryPage page=\"tokens\" />;",
+        "template": [
+          "const Tokens = () => <StoryPage page=\"tokens\" />;"
+        ]
+      }
+    }
+  }
+}
