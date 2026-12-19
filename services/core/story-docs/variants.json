@@ -26,6 +26,14 @@
           "const Cashmere = () => <StoryPage page=\"cashmere\" />;"
         ]
       },
+      "variants--warm": {
+        "id": "variants--warm",
+        "name": "Тёплый минимализм",
+        "snippet": "const Warm = () => <StoryPage page=\"warm\" />;",
+        "template": [
+          "const Warm = () => <StoryPage page=\"warm\" />;"
+        ]
+      },
       "variants--references": {
         "id": "variants--references",
         "name": "Референсы",
