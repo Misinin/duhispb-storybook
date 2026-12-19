@@ -26,6 +26,14 @@
           "const Cashmere = () => <StoryPage page=\"cashmere\" />;"
         ]
       },
+      "variants--references": {
+        "id": "variants--references",
+        "name": "Референсы",
+        "snippet": "const References = () => <StoryPage page=\"references\" />;",
+        "template": [
+          "const References = () => <StoryPage page=\"references\" />;"
+        ]
+      },
       "variants--palettes": {
         "id": "variants--palettes",
         "name": "Палитры",
