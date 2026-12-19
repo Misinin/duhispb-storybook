@@ -34,6 +34,14 @@
           "const Warm = () => <StoryPage page=\"warm\" />;"
         ]
       },
+      "variants--linen": {
+        "id": "variants--linen",
+        "name": "Оттенки льна",
+        "snippet": "const Linen = () => <StoryPage page=\"linen\" />;",
+        "template": [
+          "const Linen = () => <StoryPage page=\"linen\" />;"
+        ]
+      },
       "variants--references": {
         "id": "variants--references",
         "name": "Референсы",
